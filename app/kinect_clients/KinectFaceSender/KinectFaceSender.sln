@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KinectFaceSender", "KinectFaceSender.csproj", "{06CD5EF4-5694-4FF2-8BA4-F0CC6F3C36CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06CD5EF4-5694-4FF2-8BA4-F0CC6F3C36CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06CD5EF4-5694-4FF2-8BA4-F0CC6F3C36CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06CD5EF4-5694-4FF2-8BA4-F0CC6F3C36CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06CD5EF4-5694-4FF2-8BA4-F0CC6F3C36CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C0E1320A-48F9-4934-B6CB-35FE04D731A0}
+	EndGlobalSection
+EndGlobal

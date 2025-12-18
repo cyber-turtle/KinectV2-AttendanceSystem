@@ -1,0 +1,20 @@
+C:\Users\USER\source\repos\KinectFaceSender\bin\Debug\KinectFaceSender.exe.config
+C:\Users\USER\source\repos\KinectFaceSender\bin\Debug\KinectFaceSender.exe
+C:\Users\USER\source\repos\KinectFaceSender\bin\Debug\KinectFaceSender.pdb
+C:\Users\USER\source\repos\KinectFaceSender\bin\Debug\Microsoft.Kinect.dll
+C:\Users\USER\source\repos\KinectFaceSender\bin\Debug\Microsoft.Kinect.xml
+C:\Users\USER\source\repos\KinectFaceSender\obj\Debug\KinectFaceSender.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\KinectFaceSender\obj\Debug\KinectFaceSender.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\KinectFaceSender\obj\Debug\KinectFa.9BEBB119.Up2Date
+C:\Users\USER\source\repos\KinectFaceSender\obj\Debug\KinectFaceSender.exe
+C:\Users\USER\source\repos\KinectFaceSender\obj\Debug\KinectFaceSender.pdb
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\bin\Debug\KinectFaceSender.exe.config
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\bin\Debug\KinectFaceSender.exe
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\bin\Debug\KinectFaceSender.pdb
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\bin\Debug\Microsoft.Kinect.dll
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\bin\Debug\Microsoft.Kinect.xml
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\obj\Debug\KinectFaceSender.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\obj\Debug\KinectFaceSender.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\obj\Debug\KinectFa.9BEBB119.Up2Date
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\obj\Debug\KinectFaceSender.exe
+C:\Users\USER\Documents\PyCharm projects\app\kinect_clients\KinectFaceSender\obj\Debug\KinectFaceSender.pdb

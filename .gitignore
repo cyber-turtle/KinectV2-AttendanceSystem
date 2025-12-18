@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Databases
+*.db
+*.sqlite3
+*.pkl
+encodings_cache.pkl
+
+# Biometric Data (PII)
+app/images/student_faces/
+app/images/lecturer_faces/
+app/images/
+assets/
+
+# Logs and Exports
+logs/
+app/logs/
+app/attendance_logs/
+app/exports/
+app/accuracy_report_*.json
+
+# Credentials / Environment
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project Specific
+run_production_control_center.bat
+app/start_control_center.bat
+test_dependencies.py
+snippet.py
+testing.txt
+app/notes.txt
+app/testing.txt
